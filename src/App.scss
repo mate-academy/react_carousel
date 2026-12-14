@@ -1,1 +1,23 @@
-// style go here
+.App {
+  padding: 20px;
+  font-family: sans-serif;
+
+  &__controls {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 300px;
+  }
+
+  &__field {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+
+    input[type='number'] {
+      width: 80px;
+      padding: 4px 8px;
+    }
+  }
+}
