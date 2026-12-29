@@ -2,20 +2,20 @@ import React from 'react';
 import './Carousel.scss';
 type CarouselT = {
   images: string[];
-  step: number;
-  itemWidth: number;
-  animationDuration: number;
-  frameSize: number;
+  step?: number;
+  itemWidth?: number;
+  animationDuration?: number;
+  frameSize?: number;
   infinite?: boolean;
 };
 
 export const Carousel: React.FC<CarouselT> = ({
   images,
-  animationDuration,
-  itemWidth,
-  frameSize,
-  step,
-  infinite,
+  animationDuration = 1000,
+  itemWidth = 130,
+  frameSize = 3,
+  step = 3,
+  infinite = false,
 }) => {
   const [startIndex, setstartIndex] = React.useState(0);
   const transformPos = startIndex * (itemWidth + 10) * -1;
