@@ -1,1 +1,23 @@
 // style go here
+
+.Carousel {
+  height: 150px;
+  overflow: hidden;
+  margin: 0;
+  &__list {
+    display: flex;
+    height: 130px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    gap: 10px;
+    transform: translateX(0);
+    li {
+      flex-shrink: 0;
+
+      img {
+        height: 130px;
+      }
+    }
+  }
+}
